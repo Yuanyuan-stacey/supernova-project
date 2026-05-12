@@ -1,0 +1,94 @@
+/* ===== General Page Styling ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* ===== Navigation Bar ===== */
+nav {
+    background-color: #0b1a2f;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+}
+
+/* Navigation Links */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+nav a:hover {
+    color: #00d4ff;
+}
+
+/* ===== Main Content ===== */
+.container {
+    padding: 40px;
+}
+
+/* Headings */
+h1 {
+    font-size: 40px;
+    color: #0b1a2f;
+}
+
+h2 {
+    font-size: 28px;
+    color: #0b1a2f;
+}
+
+/* Paragraph */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ===== Buttons ===== */
+.button {
+    display: inline-block;
+    background-color: #00d4ff;
+    color: black;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #009ec3;
+    color: white;
+}
+
+/* ===== Grafana iframe ===== */
+iframe {
+    border: none;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* ===== Contact Section ===== */
+.contact-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #0b1a2f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
